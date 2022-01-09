@@ -95,11 +95,23 @@ This will speed up the video 4 times, hence make later processing quicker.
 
 ### mgwaveform
 
-Create a simple waveform from a video file. Example: 
+Create a simple waveform from the audio of a video file. Example: 
 
     ./mgwaveform.sh dance.mp4
 
+This will create a waveform display like this: 
+
 ![Waveform](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_waveform.png)
+
+### mgspectrogram
+
+Create a spectrogram from the audio of a video file. Example: 
+
+    ./mgspectrogram.sh dance.mp4
+
+This will create a 1920x1080 spectrogram using the standard settings of FFmpeg: 
+
+![Spectrogram](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_spectrogram.png)
 
 ## Batch processing
 
