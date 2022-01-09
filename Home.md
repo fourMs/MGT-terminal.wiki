@@ -9,10 +9,13 @@ Create a grid of images from a video file. Example:
 
 This will create a 3x3 grid. 
 
+![3x3 grid](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_grid.jpg)
+
 You can specify the height of each image (300), the dimensions of the grid (5x3), and the output name like this: 
 
     ./mggrid.sh dance.mp4 300 5 3 dance_grid_5x3.jpg
 
+![5x3 grid](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_grid_5x3.jpg)
 
 ## mgtiles
 
@@ -23,6 +26,7 @@ Will create a image consisting of an array of pixels based on the average colour
 
     ./mgpixelarray dance.mp4
 
+![example of pixel array](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_640.png)
 
 But for a longer video recording, like this one: 
 
@@ -84,7 +88,7 @@ Create a simple waveform from a video file. Example:
 
     ./mgwaveform.sh dance.mp4
 
-
+![Waveform](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_waveform.png)
 
 ## Batch processing
 
