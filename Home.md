@@ -1,9 +1,12 @@
-Welcome to the MGT-terminal wiki! Below we present each of the functions in this library. 
+The Musical Gestures Toolbox for Terminal is made for doing various video-related tricks in the terminal. This is mainly based on the power of [FFmpeg](http://ffmpeg.org/) and [ImageMagick](https://imagemagick.org/index.php).
 
+The toolbox was primarily developed for music research, with a particular focus on studying the motion of musicians and dancers. But it can be used for any type of motion-related analysis based on video recordings.
 
-## mggrid
+## Display the content of a video file
 
-Create a grid of images from a video file. Example:
+### mggrid
+
+Create a grid of images from a video file by sampling frames at equal distribution throughout the video. Example:
 
     ./mggrid.sh dance.mp4
 
@@ -17,10 +20,13 @@ You can specify the height of each image (300), the dimensions of the grid (5x3)
 
 ![5x3 grid](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_grid_5x3.jpg)
 
-## mgtiles
+
+### mgtiles
+
+This function is similar to mggrid but based on creating an image from a set of images (instead of a video). This function can best be used together with [mgkeyframes](https://github.com/fourMs/MGT-terminal/wiki#mgkeyframes).
 
 
-## mgpixelarray
+### mgpixelarray
 
 Will create a image consisting of an array of pixels based on the average colour of each frame in a video file. This makes most sense for long video recordings where there are scene changes. For short videos with similar colour, you will just get something like this: 
 
