@@ -28,9 +28,11 @@ Will create a image consisting of an array of pixels based on the average colour
 
 ![example of pixel array](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_640.png)
 
-But for a longer video recording, like this one: 
+Yes, that is mainly a blue line, resulting from the average colour of the video being blue throughout the entire video. The function works better on longer videos with scene changes. For example, here is a pixel array image of [Bergensbanen](https://tv.nrk.no/program/prho63004009), a 7-hour TV production of the train ride between Oslo and Bergen. The end result looks like this (1920 pixels wide):
 
+![Pixel array image (1920 pixels wide) of the 7-hour TV production Bergensbanen](https://www.arj.no/wp-content/2020/03/BergensBanen720p_mLogo_1920.png)
 
+As you see, not much is changing, but that also represents the slowness of the train ride. 
 
 
 ## mgkeyframes
