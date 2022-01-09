@@ -10,13 +10,15 @@ Create a grid of images from a video file by sampling frames at equal distributi
 
     ./mggrid.sh dance.mp4
 
-This will create a 3x3 grid. 
+By default, the source frame size is used and a 3x3 grid is created: 
 
 ![3x3 grid](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_grid.jpg)
 
-You can specify the height of each image (300), the dimensions of the grid (5x3), and the output name like this: 
+You can specify the height of each frame, the dimensions (columns x rows) and the output name like this: 
 
     ./mggrid.sh dance.mp4 300 5 3 dance_grid_5x3.jpg
+
+This will result in a grid image where each frame is 300 pixels tall, and with 5 columns and 3 rows: 
 
 ![5x3 grid](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_grid_5x3.jpg)
 
