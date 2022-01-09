@@ -1,4 +1,97 @@
-Welcome to the MGT-terminal wiki!
+Welcome to the MGT-terminal wiki! Below we present each of the functions in this library. 
+
+
+## mggrid
+
+Create a grid of images from a video file. Example:
+
+    ./mggrid.sh dance.mp4
+
+This will create a 3x3 grid. 
+
+You can specify the height of each image (300), the dimensions of the grid (5x3), and the output name like this: 
+
+    ./mggrid.sh dance.mp4 300 5 3 dance_grid_5x3.jpg
+
+
+## mgtiles
+
+
+## mgpixelarray
+
+Will create a image consisting of an array of pixels based on the average colour of each frame in a video file. This makes most sense for long video recordings where there are scene changes. For short videos with similar colour, you will just get something like this: 
+
+    ./mgpixelarray dance.mp4
+
+
+But for a longer video recording, like this one: 
+
+
+
+
+## mgkeyframes
+
+Will extract all the *keyframes* from an MPEG-file. Works best with .mp4 files. If used on, for example, .avi, it will export all frames. Example: 
+
+    ./mgkeyframes dance.mp4
+
+## mgbackground
+## mgforeground
+## mgmasks
+
+
+## Motion and motion history 
+
+
+### mgmotion
+
+
+### mghistory
+
+Create motion history video from a video file. Example: 
+
+    ./mgkeyframes dance.mp4
+
+
+### mgflow
+
+
+
+
+
+
+## mgresample
+
+
+
+
+## mgslitscan
+
+
+
+
+## Special cases
+
+### mgricohflatten
+
+
+
+## Audio features
+
+### mgwaveform
+
+Create a simple waveform from a video file. Example: 
+
+    ./mgwaveform.sh dance.mp4
+
+
+
+## Batch processing
+
+
+### mgbatchcompress
+### mgbatchrotate
+
 
 ## Other resources 
 
