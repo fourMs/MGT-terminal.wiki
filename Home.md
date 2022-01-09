@@ -95,6 +95,19 @@ This will speed up the video 4 times, hence make later processing quicker.
 
 ### mgricohflatten
 
+This function can be used to "flatten" Ricoh Theta 360-degree videos. These cameras contain two fisheye lenses, capturing two 180-degree videos next to each other. This results in video files like this: 
+
+![Screenshot from a video recorded with a Ricoh Theta.](https://www.arj.no/wp-content/2020/03/Screenshot-from-R0012298.MP4-1024x576.png)
+
+These files are not very useful to watch or work with, so we need to somehow “flatten” them into a more meaningful video file. It can be done in the Ricoh mobile phone app but may be easier to do on a computer. The FFmpeg developers are working on native support for various 360-degree video files. This is implemented in the filter [v360](https://ffmpeg.org/ffmpeg-filters.html#v360). Meanwhile, this blog post](https://github.com/96fps/ThetaS-video-remap) shows how to do the flattening based on two [PGM files](https://en.wikipedia.org/wiki/Netpbm_format#PGM_example) that contain information about how the video should be mapped:
+
+    ./mgricohflatten.sh ricoh-file.mp4
+
+The result is a flattened video file, as shown below:
+
+![Screenshot from a “flattened” 360-degree video.](https://www.arj.no/wp-content/2020/03/Screenshot-from-remapped.mp4-1024x512.png)
+
+Read more in this [blog post](https://www.arj.no/2020/03/15/360-flattening/).
 
 
 ## Audio features
