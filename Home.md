@@ -75,6 +75,14 @@ As you see, not much is changing, but that also represents the slowness of the t
 
 ### mgmotion
 
+Create a motion video by performing a "frame differencing" of the video. This means to subtract subsequent frames, which leaves only information about the pixels that changed between the frames. Example: 
+
+    ./mgmotion.sh dance.mp4
+
+This will create a motion video. Here is a screenshot from such a video: 
+
+![Screenshot of motion video](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_motion.png)
+
 
 ### mghistory
 
