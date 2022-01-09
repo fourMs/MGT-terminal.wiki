@@ -45,9 +45,15 @@ As you see, not much is changing, but that also represents the slowness of the t
 
 ## mgkeyframes
 
-Will extract all the *keyframes* from an MPEG-file. Works best with .mp4 files. If used on, for example, .avi, it will export all frames. Example: 
+This function extracts all the *keyframes* from a .mp4 file. Keyframes are used by the MPEG compression to save storage space. Each keyframe contains the whole image, while subsequent frames only store what changed after the keyframe. If the function is used on a video file that does not contain keyframes (such as a .avi file with MJPEG compression), it will export all the frames of the file. Example usage: 
 
     ./mgkeyframes dance.mp4
+
+This will generate one .tiff file for each keyframe: 
+
+![keyframe images](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_keyframes.png)
+
+These files can be used for further processing by other functions.
 
 ## mgbackground
 ## mgforeground
