@@ -43,6 +43,15 @@ These files can be used for further processing by other functions.
 ### mgforeground
 ### mgmasks
 
+### mgvideogram
+
+Create videograms (horizontal and vertical) from a video file by averaging over columns and rows respectively. Example: 
+
+    ./mgvideogram.sh dance.mp4
+
+This will create two image files, the horizontal videogram looks like this: 
+
+![Horizontal videogram](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_horizontal.jpg)
 
 ### mgpixelarray
 
