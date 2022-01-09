@@ -72,6 +72,16 @@ Create motion history video from a video file. Example:
 
     ./mgkeyframes dance.mp4
 
+This will generate a motion history video with a blurring over 10 frames: 
+
+![Frame from a motion history video](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_history.png)
+
+The number of frames to include in the history can be specified:
+
+    ./mgkeyframes dance.mp4 30
+
+This will blur over 30 frames. 
+
 
 ### mgflow
 
