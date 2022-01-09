@@ -61,12 +61,13 @@ Create motion history video from a video file. Example:
 
 
 
-
-
-
 ## mgresample
 
+This is a useful function for long videos that you want to "speed up" before running other processes. Example:
 
+    ./mgresample.sh dance.mp4 4
+
+This will speed up the video 4 times, hence make later processing quicker.
 
 
 ## mgslitscan
