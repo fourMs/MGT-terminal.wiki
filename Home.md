@@ -27,6 +27,22 @@ This will result in a grid image where each frame is 300 pixels tall, and with 5
 
 This function is similar to mggrid but based on creating an image from a set of images (instead of a video). This function can best be used together with [mgkeyframes](https://github.com/fourMs/MGT-terminal/wiki#mgkeyframes).
 
+### mgkeyframes
+
+This function extracts all the *keyframes* from a .mp4 file. Keyframes are used by the MPEG compression to save storage space. Each keyframe contains the whole image, while subsequent frames only store what changed after the keyframe. If the function is used on a video file that does not contain keyframes (such as a .avi file with MJPEG compression), it will export all the frames of the file. Example usage: 
+
+    ./mgkeyframes dance.mp4
+
+This will generate one .tiff file for each keyframe: 
+
+![keyframe images](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_keyframes.png)
+
+These files can be used for further processing by other functions.
+
+### mgbackground
+### mgforeground
+### mgmasks
+
 
 ### mgpixelarray
 
@@ -42,22 +58,7 @@ Yes, that is mainly a blue line, resulting from the average colour of the video 
 
 As you see, not much is changing, but that also represents the slowness of the train ride. 
 
-
-## mgkeyframes
-
-This function extracts all the *keyframes* from a .mp4 file. Keyframes are used by the MPEG compression to save storage space. Each keyframe contains the whole image, while subsequent frames only store what changed after the keyframe. If the function is used on a video file that does not contain keyframes (such as a .avi file with MJPEG compression), it will export all the frames of the file. Example usage: 
-
-    ./mgkeyframes dance.mp4
-
-This will generate one .tiff file for each keyframe: 
-
-![keyframe images](https://github.com/fourMs/MGT-terminal/blob/master/documentation/figures/tutorial/dance_keyframes.png)
-
-These files can be used for further processing by other functions.
-
-## mgbackground
-## mgforeground
-## mgmasks
+### mgslitscan
 
 
 ## Motion and motion history 
@@ -87,7 +88,9 @@ This will blur over 30 frames.
 
 
 
-## mgresample
+## Pre-processing
+
+### mgresample
 
 This is a useful function for long videos that you want to "speed up" before running other processes. Example:
 
@@ -96,7 +99,6 @@ This is a useful function for long videos that you want to "speed up" before run
 This will speed up the video 4 times, hence make later processing quicker.
 
 
-## mgslitscan
 
 
 
